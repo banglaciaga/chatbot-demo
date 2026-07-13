@@ -1,0 +1,138 @@
+{
+	"set_goal": {
+		"patterns": ["\\bmy goal is (?:to )?(.+)", "\\bi(?:m| am) trying to (.+)", "\\bi want to ((?:get|be|build|lose|gain) .+)"],
+		"responses": ["Love it, {name}. I'll keep '{goal}' in mind while we plan things out.", "Noted - {goal} it is. We'll build the training around that, {name}."]
+	},
+	"leg_day": {
+		"patterns": ["(?:skip|avoid|hate|dont want|dread).*\\blegs?\\b", "leg day.*(?:suck|hard|worst|hate)"],
+		"responses": ["Skipping legs is a trap, {name}. Go lighter instead - 50 to 60 percent still counts.", "A short leg session beats no leg session. Just show up and do the first set."]
+	},
+	"protein": {
+		"patterns": ["(?:how (?:much|many)|grams?|amount of).*protein", "protein.*(?:day|need|intake|take|eat)"],
+		"responses": ["For muscle growth aim for roughly 1.6 to 2.2g of protein per kg of bodyweight per day.", "Around 1.8g per kg of bodyweight is a solid daily target, {name}. Spread it across your meals."]
+	},
+	"nutrition": {
+		"patterns": ["\\b(?:hungry|starving|what (?:should|to) eat|meal prep|snack)\\b", "\\beat\\b.*\\b(?:before|after|pre|post)\\b.*(?:workout|training|gym|lift)"],
+		"responses": ["Fuel up, {name}. A mix of carbs and protein an hour or two before training gives you energy, and protein after helps recovery.", "If you're hungry, don't fight it - eat a balanced meal. Under-eating kills progress faster than any missed session."]
+	},
+	"DOMS": {
+		"patterns": ["\\b(?:sore|soreness|aching|doms)\\b", "muscles?\\s+(?:hurt|ache|pain|killing)"],
+		"responses": ["That is DOMS - Delayed Onset Muscle Soreness. Totally normal, it peaks 24 to 72 hours after training and fades. A bit of light movement helps."]
+	},
+	"rest_days": {
+		"patterns": ["(?:how (?:many|much)|need|take).*\\brest\\b", "\\brest days?\\b|\\brecovery day\\b|how often.*(?:off|break)"],
+		"responses": ["1 to 2 rest days a week works for most lifters, {name}. Muscle grows when you recover, not while you train."]
+	},
+	"motivation": {
+		"patterns": ["(?:cant|cannot|dont) (?:be bothered|feel like|want) .*(?:gym|train|work ?out)", "\\b(?:unmotivated|no motivation|losing motivation|lost motivation|feeling lazy|cant get up)\\b"],
+		"responses": ["Motivation fades, {name} - systems win. Commit to showing up for 10 minutes. Starting is the whole battle.", "Don't chase a perfect session, just chase ANY session. Half a workout beats zero."]
+	},
+	"splits": {
+		"patterns": ["(?:what|which|good|best|recommend).*\\bsplit\\b", "\\b(?:upper ?lower|push ?pull ?legs?|ppl|bro ?split|full ?body)\\b", "train(?:ing)?\\s+(\\d)\\s*(?:days?|times|x)"],
+		"responses": ["For 4 to 5 days a week, Upper/Lower is hard to beat - good frequency and recovery balance.", "3 days? Full body. 4 days? Upper/Lower. 5 to 6 days? Push Pull Legs. Match the split to your week, {name}."]
+	},
+	"bench_press": {
+		"patterns": ["(?=.*\\bbench\\b)(?=.*(?:form|technique|improve|increase|stuck|tips?|bigger|more))", "how.*\\bbench\\b"],
+		"responses": ["For a bigger bench: tuck your elbows to about 45 degrees, plant your feet, arch slightly, and touch at the lower chest. Add weight in small jumps.", "Stuck on bench, {name}? Add paused reps and close-grip work, and check you're actually eating enough."]
+	},
+	"form_check": {
+		"patterns": ["\\b(?:proper|good|correct|right|bad|check my|hows? my|is my)\\s+form\\b", "\\bform\\s*(?:check|for|on)\\b", "\\btechnique\\b", "how (?:do|to) .*(?:properly|correctly|right)\\b"],
+		"responses": ["Form first, {name}. Film a set from the side, keep it controlled, and don't chase weight until the reps look clean.", "Good form beats heavy sloppy reps every time, {name}. Slow the lowering phase, brace your core, and own the full range."]
+	},
+	"chest_exercises": {
+		"patterns": ["(?=.*\\b(?:chest|pecs?)\\b)(?=.*\\b(?:exercise|exercises|workout|train|training|build|grow|hit|target|develop|bigger|wider|rounder|routine|day|work|reps?|sets?|move|movement|get)\\b)", "\\b(?:push ?ups?|chest press|incline press|dips?|chest fly|flyes?|flies)\\b"],
+		"responses": ["For chest, {name}: press variations (flat, incline, dips) plus a fly for the stretch. Push close to failure and add a little weight over time.", "Build your chest with a heavy press, an incline press and some flyes, {name}. Control the stretch at the bottom - that's where growth lives."]
+	},
+	"back_exercises": {
+		"patterns": ["(?=.*\\b(?:back|lats?|traps?)\\b)(?=.*\\b(?:exercise|exercises|workout|train|training|build|grow|hit|target|develop|bigger|wider|rounder|routine|day|work|reps?|sets?|move|movement|get)\\b)", "\\b(?:pull ?ups?|chin ?ups?|rows?|lat pulldown|deadlift|pulldowns?)\\b"],
+		"responses": ["For a bigger back, {name}: pull-ups and rows are the bread and butter. Pull with your elbows, not your hands.", "Back day, {name}? Mix a vertical pull (pull-ups or pulldowns) with a horizontal row, and squeeze hard at the top of each rep."]
+	},
+	"leg_exercises": {
+		"patterns": ["(?=.*\\b(?:legs?|quads?|hamstrings?|calves|calf|glutes?)\\b)(?=.*\\b(?:exercise|exercises|workout|train|training|build|grow|hit|target|develop|bigger|wider|rounder|routine|day|work|reps?|sets?|move|movement|get)\\b)", "\\b(?:squats?|lunges?|leg press|rdl|romanian deadlift|calf raises?|leg curl|leg extension)\\b"],
+		"responses": ["Legs love volume, {name}: squat or leg-press for quads, an RDL for hamstrings, and don't skip calves. Full depth, controlled tempo.", "For legs, {name}, anchor the session on a big squat or press, add a hip-hinge for hamstrings, and push the last few reps hard."]
+	},
+	"shoulder_exercises": {
+		"patterns": ["(?=.*\\b(?:shoulders?|delts?|deltoids?)\\b)(?=.*\\b(?:exercise|exercises|workout|train|training|build|grow|hit|target|develop|bigger|wider|rounder|routine|day|work|reps?|sets?|move|movement|get)\\b)", "\\b(?:overhead press|ohp|shoulder press|lateral raises?|side raises?|face pulls?)\\b"],
+		"responses": ["Round delts come from pressing plus raises, {name}: an overhead press for size and lateral raises for width. Keep the raises light and strict.", "For shoulders, {name}, press overhead heavy and add plenty of lateral raises. Face pulls keep the rear delts and your posture healthy."]
+	},
+	"arm_exercises": {
+		"patterns": ["(?=.*\\b(?:arms?|biceps?|triceps?|bis|tris)\\b)(?=.*\\b(?:exercise|exercises|workout|train|training|build|grow|hit|target|develop|bigger|wider|rounder|routine|day|work|reps?|sets?|move|movement|get)\\b)", "\\b(?:curls?|bicep curl|tricep(?:s)? (?:pushdown|extension)|pushdowns?|skull ?crushers?)\\b"],
+		"responses": ["Bigger arms, {name}? Hit triceps hard - they're two-thirds of the arm - with pushdowns and overhead extensions, then curl for the biceps.", "For arms, {name}, pair curls with tricep pushdowns and control the lowering phase. Arms grow from volume and consistency, not ego weight."]
+	},
+	"core_exercises": {
+		"patterns": ["(?=.*\\b(?:core|abs?|abdominals?|six ?pack|obliques?)\\b)(?=.*\\b(?:exercise|exercises|workout|train|training|build|grow|hit|target|develop|routine|day|work|reps?|sets?|move|movement|get)\\b)", "\\b(?:planks?|crunches|crunch|hanging leg raises?|ab wheel|sit ?ups?)\\b"],
+		"responses": ["Abs are built in the gym and the kitchen, {name}: train them with planks, hanging leg raises and cable crunches, then keep body-fat in check.", "For core, {name}, mix an anti-extension move (plank or ab wheel) with some weighted crunches. Visible abs still come down to nutrition though."]
+	},
+	"fatigue": {
+		"patterns": ["\\b(?:tired|exhausted|worn ?out|no energy|knackered|drained|shattered|burnt ?out)\\b", "\\bi(?:m| am) (?:so |really |very )?(?:tired|done|beat)\\b"],
+		"responses": ["Sounds like your body needs a breather, {name}. A rest day or a lighter session is not lazy, it's smart. Recovery is where the gains happen.", "Being wiped out is a signal, not a weakness. Get some sleep, eat well, and come back stronger."]
+	},
+	"hydration": {
+		"patterns": ["(?:how much|enough|amount of).*water", "\\b(?:hydration|hydrate|dehydrated|thirsty|drink water)\\b"],
+		"responses": ["Aim for roughly 3 to 4 litres of water a day if you train hard, {name}. More if it's hot or you sweat a lot.", "A rough rule: sip through the day and add extra around your workout. Pale-yellow means you're on track."]
+	},
+	"sleep": {
+		"patterns": ["(?:how much|enough).*sleep", "\\b(?:sleep|insomnia|cant sleep|rest well|recover overnight)\\b"],
+		"responses": ["Shoot for 7 to 9 hours, {name}. Sleep is the most underrated supplement there is.", "Bad sleep tanks recovery and strength. Keep a routine, cut screens before bed, and your lifts will thank you."]
+	},
+	"supplements": {
+		"patterns": ["\\b(?:creatine|supplements?|pre ?workout|whey|bcaa)\\b", "should i (?:take|use).*(?:creatine|supplement|protein powder)"],
+		"responses": ["Keep it simple, {name}: creatine (5g a day) and a protein powder cover 90 percent of what most people need. The rest is marketing.", "Creatine monohydrate is the most researched supplement out there. 5g daily, no need to load. Everything else is optional."]
+	},
+	"cardio": {
+		"patterns": ["\\b(?:cardio|running|hiit|conditioning|steps?|treadmill)\\b", "(?:lose|burn).*(?:fat|weight).*cardio"],
+		"responses": ["Cardio and lifting aren't enemies, {name}. 2 to 3 easy sessions a week helps recovery and heart health without killing your gains.", "For fat loss, walking is underrated - aim for a step target and keep lifting heavy to hold on to muscle."]
+	},
+	"warm_up": {
+		"patterns": ["\\b(?:warm ?up|warmup|stretch|mobility|before (?:i|my) (?:lift|workout))\\b"],
+		"responses": ["A good warm-up: 5 minutes of light cardio, then ramp-up sets on your first lift. Skip the long static stretching before lifting.", "Warm up the movement you're about to do, {name}. Empty bar, then build up in sets. Saves your joints."]
+	},
+	"cutting": {
+		"patterns": ["\\b(?:cut|cutting|lose (?:fat|weight)|shredded|lean out|calorie deficit)\\b"],
+		"responses": ["To cut, {name}, eat in a small deficit (around 300 to 500 calories under maintenance), keep protein high, and keep lifting to hold your muscle.", "Losing fat is mostly diet. Track roughly, stay a bit under maintenance, and be patient - 0.5 to 1 percent bodyweight a week is plenty."]
+	},
+	"bulking": {
+		"patterns": ["\\b(?:bulk|bulking|gain (?:muscle|mass|weight)|get bigger|put on size)\\b"],
+		"responses": ["To bulk, {name}, eat a slight surplus (around 200 to 400 calories over maintenance), hit your protein, and push progressive overload.", "Lean bulk beats a dirty bulk. Small surplus, train hard, and add weight to the bar over time."]
+	},
+	"plateau": {
+		"patterns": ["\\b(?:plateau|stuck|not (?:growing|improving)|no progress|stalled|cant (?:progress|grow))\\b"],
+		"responses": ["Plateaus happen to everyone, {name}. Check your sleep, food, and whether you're actually adding reps or weight over weeks. Small changes restart progress.", "Stalled? Try a deload week, then push again. Sometimes progress needs a step back before the next jump."]
+	},
+	"thanks": {
+		"patterns": ["\\b(?:thanks|thank you|thx|cheers|appreciate it|nice one)\\b"],
+		"responses": ["Anytime, {name}. Now go put in the work.", "No problem at all - that's what I'm here for."]
+	},
+	"bot_identity": {
+		"patterns": ["\\b(?:who are you|what are you|your name|are you (?:a )?(?:bot|real|human))\\b", "what can you (?:do|help)"],
+		"responses": ["I'm SpotBot, your gym spotter in text form. Ask me about training, recovery, nutrition, or motivation.", "SpotBot here - part coach, part hype man. I can help with splits, protein, soreness, cutting, bulking and more."]
+	},
+	"greeting": {
+		"patterns": ["\\b(?:hi|hello|hey|wassup|whats up|yo|howdy|morning)\\b"],
+		"responses": ["Hey {name}, SpotBot here. How can I help?", "What's up {name}! What are we working on today?", "Hey there, {name}. Ready to train?"]
+	},
+	"goodbye": {
+		"patterns": ["\\b(?:bye|goodbye|cya|see you|see ya|later|im done|catch you later)\\b"],
+		"responses": ["Have a good one {name}, if you would like to terminate the chat please enter 'quit' or 'exit'"]
+	},
+	"terminate": {
+		"patterns": ["^(?:exit|quit)$"],
+		"responses": ["Later {name}! Don't skip leg day.", "See you at the gym, {name}. Go get it.", "Take care, {name}. Same energy next session."]
+	},
+	"name_intro": {
+		"patterns": ["\\bmy name is (\\w+)", "\\bcall me (\\w+)", "\\byou can call me (\\w+)", "\\bi(?:m| am) (\\w+)$"],
+		"responses": ["Nice to meet you, {name}! Ready to train?", "Good to have you here, {name}. Let's get to work.", "Welcome aboard, {name}!"]
+	},
+	"low_mood": {
+		"patterns": [],
+		"responses": ["Don't beat yourself up about it {name}, we all start somewhere", "The hardest part is starting, and the fact that you are here means you have that will to make a change"]
+	},
+	"good_mood": {
+		"patterns": [],
+		"responses": ["That's great to hear {name}!", "Keep at it {name}!"]
+	},
+	"neutral": {
+		"patterns" : [],
+		"responses": ["Sorry, I didn't get that"]
+	}
+}
